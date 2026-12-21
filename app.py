@@ -106,5 +106,5 @@ plt.close(fig)
 # 8. THÔNG TIN NGƯỜI TẠO
 st.markdown("---")
 
-st.caption("Người tạo ứng dụng: THAY_TEN_CUA_BAN")
-st.caption("MSSV: THAY_MSSV_CUA_BAN")
+st.caption("Người tạo ứng dụng:Trần Gia Thùy")
+st.caption("MSSV: 051308002225")
